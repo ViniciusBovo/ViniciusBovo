@@ -1,15 +1,14 @@
-# Olá 👋, me chamo Vinicius Liberatti Bovo
+<!-- HEADER ANIMADO (CAPSULE RENDER) -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E293B&height=180&section=header&text=Vinicius%20Liberatti%20Bovo&fontSize=36&fontColor=F8FAFC&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack%20%7C%20Estudante%20de%20DSM&descSize=16&descAlignY=60&descColor=38BDF8&animation=fadeIn" alt="Banner Vinicius Bovo" />
+</div>
 
-🎓 **Estudante de Desenvolvimento de Software Multiplataforma** | 🚀🔥 **Desenvolvedor Full Stack em Formação**
-
-## 🧠 Sobre Mim
-Eu crio **aplicações web modernas**, **interfaces de usuário intuitivas** e **aplicativos multiplataforma de alta performance**.
-
-Estou profundamente focado em **React, Flutter, arquitetura de componentes, estilização avançada e design limpo**.
-
-Também gosto de explorar interfaces criativas, micro-interações e ferramentas de design modernas.
-
----
+<!-- TYPING SVG DINÂMICO -->
+<div align="center">
+  <a href="https://github.com/ViniciusBovo">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Construindo+aplica%C3%A7%C3%B5es+web+modernas+e+escal%C3%A1veis.;Arquitetura+limpa%2C+UI%2FUX+minimalista+e+alta+performance.;React+%E2%80%A2+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python+%E2%80%A2+Docker" alt="Typing SVG" />
+  </a>
+</div>
 
 ## 🌐 Onde me encontrar
 
